@@ -1,7 +1,7 @@
 # ТверьКамень — «Укладка брусчатки» (демо)
 
-**Демо на GitHub Pages:** https://bojulka2-ship-it.github.io/ukladka-demo/  
-**Репозиторий:** https://github.com/bojulka2-ship-it/ukladka-demo
+**Демо на GitHub Pages:** https://bojulka2.github.io/ukladka-demo/  
+**Репозиторий:** https://github.com/bojulka2/ukladka-demo
 
 Статичный лендинг + 3 статьи. Без формы заявок, без бэкенда: все CTA — `tel:` на телефон проекта.
 
@@ -44,7 +44,7 @@ Z4/
 
 ## Деплой: GitHub Pages (демо)
 
-**Живое демо:** https://bojulka2-ship-it.github.io/ukladka-demo/
+**Живое демо:** https://bojulka2.github.io/ukladka-demo/
 
 Сайт полностью статический, все пути **относительные** — из корня любого репозитория он открывается как есть, сборка не нужна.
 
@@ -52,7 +52,7 @@ Z4/
 
 Реализовано: репозиторий `ukladka-demo`, Pages: **Deploy from a branch** → `main` / `(root)`.
 
-Адрес: **https://bojulka2-ship-it.github.io/ukladka-demo/**
+Адрес: **https://bojulka2.github.io/ukladka-demo/**
 
 Что проверить на демо: главная, три статьи, картинки, кнопки «Позвонить».
 
